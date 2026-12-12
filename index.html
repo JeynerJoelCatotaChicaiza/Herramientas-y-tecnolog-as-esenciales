@@ -3,11 +3,181 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Desarrollo Web</title>
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="description" content="Proyecto educativo sobre los fundamentos del desarrollo web y HTML5.">
+    <title>Desarrollo Web | Proyecto Institucional</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #263238;
+            background: #f4f6f8;
+        }
+        header {
+            padding: 28px 18px;
+            text-align: center;
+            color: white;
+            background: #263b59;
+        }
+        nav {
+            padding: 12px;
+            text-align: center;
+            background: #17283f;
+        }
+        nav a {
+            display: inline-block;
+            margin: 5px 12px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover { text-decoration: underline; }
+        main {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 270px;
+            gap: 22px;
+            max-width: 1100px;
+            margin: 25px auto;
+            padding: 0 18px;
+        }
+        section, aside {
+            margin-bottom: 22px;
+            padding: 22px;
+            border-radius: 10px;
+            background: white;
+            box-shadow: 0 2px 8px #00000012;
+        }
+        h2 { color: #263b59; }
+        .imagen-proyecto {
+            display: block;
+            width: 100%;
+            max-height: 330px;
+            margin-top: 15px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .video {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%;
+            margin-top: 15px;
+        }
+        .video iframe,
+        .video img {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border: 0;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+        footer {
+            padding: 20px;
+            text-align: center;
+            color: white;
+            background: #17283f;
+        }
+        @media (max-width: 750px) {
+            main { grid-template-columns: 1fr; }
+            nav a { margin: 5px 7px; }
+        }
+    </style>
 </head>
 <body>
-    <h1>Desarrollo Web</h1>
-    <h2>Primera página web creada con HTML para la asignatura Desarrollo de Aplicaciones Web</h2>
-    <h3>Desarrollado por Jeyner Joel Catota Chicaiza</h3>
+    <header>
+        <h1>Desarrollo Web</h1>
+        <p>Aprendiendo a crear páginas web con HTML5</p>
+    </header>
+
+    <nav aria-label="Menú principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#quienes-somos">Quiénes Somos</a>
+        <a href="#servicios">Servicios o Productos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <main>
+        <div>
+            <section id="inicio">
+                <h2>Inicio</h2>
+                <p>Bienvenidos a nuestro sitio web educativo. Este espacio presenta los conceptos básicos del desarrollo web y muestra cómo se puede organizar la información de una página utilizando HTML5.</p>
+            </section>
+
+            <section id="quienes-somos">
+                <h2>Quiénes Somos</h2>
+                <article>
+                    <p>Este proyecto web tiene como propósito presentar de manera sencilla el área del desarrollo de aplicaciones web. Está dirigido a personas que desean conocer cómo se construye una página de Internet y cuáles son los elementos que permiten organizar su contenido. A través de este sitio se explican algunos conceptos iniciales de HTML5, el lenguaje de marcado que permite definir títulos, párrafos, imágenes, enlaces, listas y otras partes de una página. También se destaca la importancia de utilizar etiquetas semánticas, porque ayudan a identificar la función de cada sección y facilitan la comprensión del código. El proyecto forma parte de las actividades de aprendizaje de la asignatura Desarrollo de Aplicaciones Web. Su contenido se irá ampliando conforme se adquieran nuevos conocimientos y se practiquen herramientas para crear sitios accesibles, ordenados y fáciles de utilizar.</p>
+                </article>
+                <img class="imagen-proyecto"
+                     src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80"
+                     alt="Computadora portátil con código de programación en pantalla">
+            </section>
+
+            <section id="servicios">
+                <h2>Servicios o Productos</h2>
+                <p>En este espacio se presentan los principales contenidos y recursos del proyecto:</p>
+                <ul>
+                    <li>Introducción a HTML5 y su estructura.</li>
+                    <li>Creación de títulos, párrafos y listas.</li>
+                    <li>Organización de páginas con etiquetas semánticas.</li>
+                    <li>Inserción de imágenes, enlaces y videos.</li>
+                    <li>Prácticas básicas para construir sitios web.</li>
+                </ul>
+            </section>
+
+            <section id="contacto">
+                <h2>Contacto</h2>
+                <p>Si deseas realizar una consulta sobre este proyecto académico, puedes comunicarte mediante los siguientes medios:</p>
+                <ul>
+                    <li>Correo electrónico: <a href="mailto:contacto.desarrolloweb@proyect.com">contacto.desarrolloweb@example.com</a></li>
+                    <li>Teléfono: <a href="tel:+593999123456">+593 99 912 3456</a></li>
+                    <li>Dirección: Machala, El Oro, Ecuador (actualizar si corresponde).</li>
+                    <li>Facebook: <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Visitar Facebook</a></li>
+                    <li>Instagram: <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Visitar Instagram</a></li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Video relacionado</h2>
+                <p>Video introductorio para conocer los fundamentos de HTML:</p>
+                <div class="video">
+                    <iframe
+                        src="https://www.youtube.com/embed/it1rTvBcfRg"
+                        title="Video de YouTube relacionado con el proyecto"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </section>
+        </div>
+
+        <aside>
+            <h2>Información complementaria</h2>
+            <h3>¿Qué es HTML5?</h3>
+            <p>HTML5 es la versión moderna del lenguaje de marcado utilizado para estructurar el contenido de las páginas web.</p>
+            <h3>Recomendación</h3>
+            <p>Practica escribiendo y organizando el código, revisa que las etiquetas estén correctamente cerradas y prueba la página en un navegador.</p>
+            <h3>Horario de consulta</h3>
+            <p>Atención académica: colocar aquí los días y horarios disponibles.</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>Desarrollado por: Jeyner Joel Catota Chicaiza</p>
+        <p>Asignatura: Desarrollo de Aplicaciones Web</p>
+        <p>&copy; 2026 - Proyecto académico</p>
+    </footer>
+
+    <script>
+        if (location.protocol === "file:") {
+            document.querySelector(".video").innerHTML =
+                '<a href="https://www.youtube.com/watch?v=it1rTvBcfRg" target="_blank" rel="noopener noreferrer">' +
+                '<img src="https://img.youtube.com/vi/it1rTvBcfRg/hqdefault.jpg" alt="Abrir el video en YouTube">' +
+                '</a>';
+        }
+    </script>
 </body>
 </html>
